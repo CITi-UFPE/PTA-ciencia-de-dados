@@ -1,7 +1,15 @@
+agno_env/
 # Byte-compiled / optimized / DLL files
+*.csv
 __pycache__/
 *.py[codz]
 *$py.class
+
+# Ignorar arquivos de ambiente (Segurança)
+.env
+
+# Ignorar PDFs gerados automaticamente
+*.pdf
 
 # C extensions
 *.so
